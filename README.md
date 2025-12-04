@@ -18,6 +18,44 @@ Ok to proceed? (y) y
 npx shadcn@3.3.1 init
 npx shadcn@3.3.1 add --all
 
+npm install prisma tsx @types/pg --save-dev
+
+npm install @prisma/client @prisma/adapter-pg dotenv pg
+
+npx prisma migrate dev
+
+npx prisma studio
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## Getting Started
 
 First, run the development server:
